@@ -1,7 +1,6 @@
 import asyncio
 import aioble
 import bluetooth
-import struct
 from machine import PWM, Pin
 
 SERVICE_NAME = "ESP32 Servo"
@@ -63,7 +62,7 @@ async def peripheral_task():
 async def main():
     t1 = asyncio.create_task(wait_for_servo_angle())
     t2 = asyncio.create_task(peripheral_task())
-    await asyncio.gather(t2)
+    await asyncio.gather(t1, t2)
     
 asyncio.run(main())
 
