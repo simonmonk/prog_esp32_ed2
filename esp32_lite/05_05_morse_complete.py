@@ -22,10 +22,7 @@ codes = {
 }
 
 def send_pulse(dot_or_dash):
-    if dot_or_dash == '.':
-        delay = dot_duration
-    else:
-        delay = dash_duration
+    delay = durations[dot_or_dash]
     led.on()
     sleep(delay)
     led.off()

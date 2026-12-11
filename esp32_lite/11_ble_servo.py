@@ -10,7 +10,7 @@ SERVO_UUID = bluetooth.UUID('66d97a32-c887-4b93-87f9-98013aa2e964')
 ADVERTISING_INTERVAL_MICROS = 100000
 
 ble_service = aioble.Service(SERVICE_UUID)
-servo_characteristic = aioble.Characteristic(ble_service, SERVO_UUID, write=True, notify=True, capture=True)
+servo_characteristic = aioble.Characteristic(ble_service, SERVO_UUID, write=True, capture=True)
 aioble.register_services(ble_service)
 
 servo = PWM(Pin(32))

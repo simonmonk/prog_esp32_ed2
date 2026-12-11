@@ -37,7 +37,7 @@
     }
 
     sliderControl.addEventListener('input', (event) => {
-        angle = sliderControl.value;
+        const angle = sliderControl.value;
         set_servo_angle(angle)
     });
 
@@ -84,12 +84,9 @@
 
     function set_servo_angle(angle){
         if (bleServer && bleServer.connected) {
-            bleServiceFound.getCharacteristic(servoCharacteristic)
-            .then(characteristic => {
-                //alert("Found the servo characteristic: ", characteristic.uuid);
-                const data = new Uint8Array([angle]);
-                return characteristic.writeValue(data);
-            })
+            //alert("Found the servo characteristic: ", servoCharacteristicFound.uuid);
+            const data = new Uint8Array([angle]);
+            servoCharacteristicFound.writeValue(data)
             .catch(error => {
                 console.log("Error writing to the Servo characteristic: " + error);
             });
