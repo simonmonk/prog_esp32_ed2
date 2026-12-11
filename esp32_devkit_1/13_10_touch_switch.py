@@ -2,7 +2,7 @@ from machine import TouchPad, Pin, Signal
 from time import sleep
 
 touch_pad = TouchPad(Pin(32))
-led = Signal(22, Pin.OUT, invert=True)
+led = Signal(2, Pin.OUT)
 
 touch_thresold = 100
 

@@ -1,7 +1,7 @@
 from machine import Pin, Signal
 from time import sleep
 
-led = Signal(22, Pin.OUT, invert=True)
+led = Signal(2, Pin.OUT)
 
 def blink(times, delay):
     for x in range(1, times+1):

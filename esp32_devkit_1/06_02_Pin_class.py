@@ -1,3 +1,3 @@
 from machine import Pin, Signal
-led = Signal(22, Pin.OUT, invert=True)
+led = Signal(2, Pin.OUT)
 led.on()
