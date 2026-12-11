@@ -1,4 +1,4 @@
-from machine import ADC, Pin
+from machine import ADC
 from time import sleep
 
 analog = ADC(32)

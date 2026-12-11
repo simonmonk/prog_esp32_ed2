@@ -1,5 +1,4 @@
 from machine import TouchPad, Pin, Signal
-from time import sleep
 
 touch_pad = TouchPad(Pin(32))
 led = Signal(22, Pin.OUT, invert=True)
