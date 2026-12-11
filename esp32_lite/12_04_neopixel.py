@@ -24,9 +24,9 @@ print("Enter the LED's number to turn it on")
 print("or c-clear r-randomize")
 while True:
     led_str = input("command: ")
-    if (led_str == 'c'):
+    if led_str == 'c':
         clear()
-    elif (led_str == 'r'):
+    elif led_str == 'r':
         randomize()
     else:
         led = int(led_str)

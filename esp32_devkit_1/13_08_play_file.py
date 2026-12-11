@@ -32,4 +32,4 @@ timer = Timer(0)
 timer.init(freq=8000, mode=Timer.PERIODIC, callback=tick)
 
 while True:
-    pass
+    time.sleep(1) # keep running while the timer plays the sound
