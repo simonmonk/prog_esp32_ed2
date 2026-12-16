@@ -74,7 +74,7 @@ connect_wifi(ssid, password)
 
 @app.route('/')
 def index(request):
-    return index_page, 400, {'Content-Type': 'text/html'}
+    return index_page, 200, {'Content-Type': 'text/html'}
 
 @app.route('/light')
 def temp(request):
