@@ -10,9 +10,9 @@ index_page = '''
 <!DOCTYPE html>
 <html>
 <head>
-  <script src="http://ajax.googleapis.com/ajax/libs/jquery/1.7.2/jquery.min.js" type="text/javascript" charset="utf-8"></script>
-  <script src="http://cdnjs.cloudflare.com/ajax/libs/raphael/2.1.0/raphael-min.js"></script> 
-  <script src="https://cdnjs.cloudflare.com/ajax/libs/justgage/1.6.1/justgage.min.js"></script>
+  <script src="https://ajax.googleapis.com/ajax/libs/jquery/1.7.2/jquery.min.js" integrity="sha384-SDFvKZaD/OapoAVqhWJM8vThqq+NQWczamziIoxiMYVNrVeUUrf2zhbsFvuHOrAh" crossorigin="anonymous"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/raphael/2.1.0/raphael-min.js" integrity="sha384-8XEfPUNnHyHtKtNgJfkQXsUtG2EfGr/HG4+bFNBMuBn/Cyr+oNDNEWM2m62MS2Ma" crossorigin="anonymous"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/justgage/1.6.1/justgage.min.js" integrity="sha384-mLBgYR5ept1h7eHDGIX/xpBNDoA7a2ICos0r2hG5r1B/HRFGvDcfklqALh+iFfvX" crossorigin="anonymous"></script>
   <script>
   function callback(lightStr, status){
     if (status == "success") {
