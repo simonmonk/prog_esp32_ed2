@@ -3,7 +3,7 @@ from onewire import OneWire
 from ds18x20 import DS18X20
 from time import sleep
 
-sensor_pin = Pin(4, Pin.PULL_UP)
+sensor_pin = Pin(4)
 sensor_bus = DS18X20(OneWire(sensor_pin))
 
 sensor = sensor_bus.scan()[0]
