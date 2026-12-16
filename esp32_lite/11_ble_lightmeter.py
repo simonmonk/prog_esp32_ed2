@@ -1,7 +1,6 @@
 import asyncio
 import aioble
 import bluetooth
-import struct
 from machine import ADC, Pin
 
 SERVICE_NAME = "ESP32 Lightmeter"
