@@ -1,7 +1,7 @@
 from machine import Pin, PWM
 from time import sleep
 
-led = PWM(Pin(22))
+led = PWM(Pin(2))
 
 while True:
     brightness_str = input('brightness (0-100):')

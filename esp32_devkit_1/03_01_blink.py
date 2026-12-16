@@ -1,7 +1,7 @@
 from machine import Signal, Pin
 from time import sleep
 
-led = Signal(22, Pin.OUT, invert=True)
+led = Signal(2, Pin.OUT)
 
 while True:
     led.on()

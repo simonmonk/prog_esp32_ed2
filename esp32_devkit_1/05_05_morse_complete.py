@@ -1,7 +1,7 @@
 from machine import Pin, Signal
 from time import sleep
 
-led = Signal(22, Pin.OUT, invert=True)
+led = Signal(2, Pin.OUT)
 
 dot_duration = 0.2
 dash_duration = dot_duration * 3

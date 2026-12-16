@@ -1,7 +1,7 @@
 from machine import Pin, Timer
 from time import sleep
 
-led = Pin(22, Pin.OUT)
+led = Pin(2, Pin.OUT)
 
 led_state = 0
 

@@ -2,7 +2,7 @@ from machine import Pin, Signal
 from time import sleep
 from random import randint
 
-led = Signal(22, Pin.OUT, invert=True)
+led = Signal(2, Pin.OUT)
 
 def throw_dice(num_dice=1):
     total = 0
