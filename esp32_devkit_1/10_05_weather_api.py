@@ -22,7 +22,7 @@ def connect_wifi(ssid, password):
 
 def get_weather():
     response = urequests.get(url)
-    if (response.status_code == 200):
+    if response.status_code == 200:
         data = json.loads(response.text)
         # print(data)
         description = data['weather'][0]['description']
