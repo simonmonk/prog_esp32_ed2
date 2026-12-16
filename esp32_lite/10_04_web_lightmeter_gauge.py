@@ -77,7 +77,7 @@ def index(request):
     return index_page, 200, {'Content-Type': 'text/html'}
 
 @app.route('/light')
-def temp(request):
+def light(request):
     return str(read_light())
 
 app.run(port=80)

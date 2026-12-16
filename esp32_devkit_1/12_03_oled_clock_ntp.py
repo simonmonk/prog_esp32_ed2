@@ -1,4 +1,4 @@
-from machine import Pin, I2C, RTC
+from machine import Pin, I2C
 from ssd1306 import SSD1306_I2C
 from math import sin, cos, radians
 from time import sleep
@@ -81,7 +81,6 @@ def set_time():
         message('Update Success', delay=2)
     except:
         message('NTP fail', delay=2)
-    oled.show()
 
 set_time()
 

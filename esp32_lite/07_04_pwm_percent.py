@@ -1,5 +1,4 @@
 from machine import Pin, PWM
-from time import sleep
 
 led = PWM(Pin(22))
 

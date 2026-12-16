@@ -10,7 +10,6 @@ scale_factor = 100
 offset = 127
 
 def fill_sine_table():
-    global sine_table
     for i in range(0, num_samples):
         angle_degrees = i * angle_per_sample
         sine_table.append(int(sin(radians(angle_degrees)) * scale_factor + offset))

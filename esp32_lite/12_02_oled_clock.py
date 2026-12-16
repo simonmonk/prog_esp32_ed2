@@ -1,4 +1,4 @@
-from machine import Pin, I2C, RTC
+from machine import Pin, I2C
 from ssd1306 import SSD1306_I2C
 from math import sin, cos, radians
 from time import sleep, localtime

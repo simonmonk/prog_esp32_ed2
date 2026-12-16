@@ -6,7 +6,7 @@ led = Pin(22, Pin.OUT)
 led_state = 0
 
 def tick(timer):
-    global led, led_state
+    global led_state
     led.value(led_state)
     led_state ^= 1 
 
